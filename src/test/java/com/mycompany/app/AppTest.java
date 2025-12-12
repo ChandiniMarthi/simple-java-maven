@@ -23,3 +23,5 @@ public class AppTest
         assertEquals("Hello World!", app.getMessage());
     }
 }
+
+--change 1
